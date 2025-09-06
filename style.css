@@ -1,0 +1,247 @@
+:root {
+  --dark-color: #19283f;
+  --green-color: #33d1cc;
+  --red-color: #ff3150;
+  --yellow-color: #ffc400;
+  --section-color: #eff7fa;
+}
+*{
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Roboto", sans-serif;
+ 
+
+}
+.main-btn {
+  background-color: var(--red-color);
+  color: var(--yellow-color);
+  padding: 0.5rem 1rem;
+}
+.main-btn:hover {
+  color: var(--yellow-color);
+}
+/* .main-title::after {
+  content: "";
+  width: 120px;
+  height: 2px;
+  background-color: var(--green-color);
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+} */
+
+/* Start Navbar */
+.navbar {
+  background-color: var(--dark-color);
+}
+.navbar .navbar-nav .nav-link {
+  color: white;
+}
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav .nav-link:focus,
+.navbar .navbar-nav .nav-link:hover {
+  color: var(--green-color);
+}
+.navbar .search {
+  border-left: 1px solid var(--green-color);
+}
+.navbar .search svg {
+  color: var(--green-color);
+}
+
+.navbar .navbar-toggler {
+  color: white;
+  font-size: 25px;
+  border-color: white;
+}
+.navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar .navbar-toggler[aria-expanded="true"] {
+  border-color: var(--green-color);
+}
+/* End Navbar */
+
+/* Start Landing */
+.landing{
+  background-color: var(--dark-color);
+  min-height: calc(100vh - 72px);
+}
+/* Start Our Work */
+.our-work {
+  background-color: var(--section-color);
+}
+.our-work ul .active {
+  background-color: var(--red-color);
+  color: var(--yellow-color);
+}
+
+.our-work ul li {
+  padding: 0.5rem 1rem;
+}
+.our-work ul li:not(.active):hover {
+  color: var(--red-color);
+}
+.our-work .box {
+  padding: 5px;
+  overflow: hidden;
+  position: relative;
+}
+.our-work .box::before {
+  content: attr(data-work);
+  position: absolute;
+  background-color: rgb(51 209 204 / 76%);
+  width: calc(100% - 10px);
+  height: calc(100% - 10px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s;
+  font-size: 1.5rem;
+  transform: translateX(calc(-100% - 5px));
+}
+.our-work .box:hover::before {
+  transform: translateX(0);
+}
+.ur-work .underline{
+   width: 100px;
+  height: 3px;
+  background-color: var(--green-color); 
+  margin: 15px auto ;
+}
+.service-icon i {
+  font-size: 70px;
+  color: #00bcd4;
+  padding-top: 120px;
+  
+}
+
+.number-bg {
+  font-size: 200px;
+  font-weight: bold;
+  color: rgba(0, 0, 0, 0.05);
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 0;
+  
+}
+
+.service-box {
+  position: relative;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.service-content {
+  position: relative;
+  z-index: 1;
+}
+
+.title {
+  font-weight: bold;
+  color: goldenrod;
+  margin-top: 20px;
+}
+
+.desc {
+  color: #333;
+}
+
+.card-title {
+  margin: -20px -1rem 1rem -1rem;
+  font-size: 16px;
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+.start{
+  background-color: var(--dark-color);
+  min-height: calc(50vh - 40px);
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+}
+.newsletter-section {
+  background-color: var(--yellow-color); 
+  padding: 30px;
+}
+.newsletter-text {
+  color: #000; 
+}
+.form-control {
+  border: none;
+  border-bottom: 2px solid #343a40;
+  background-color: transparent; 
+  border-radius: 0;
+  padding-left: 0;
+}
+.form-control:focus {
+  box-shadow: none;
+  border-bottom-color: var(--green-color); 
+}
+.btn-subscribe {
+  background-color: var(--dark-color);
+  color: var(--yellow-color);
+  border-radius: 20px;
+  padding: 10px 30px;
+}
+.btn-subscribe:hover {
+  background-color: #495057; 
+}
+/* Start Footer */
+.footer {
+ background-color: var(--dark-color);
+}
+
+.footer .copyright > span {
+ color: var(--green-color);
+}
+
+.footer .links h5 {
+ color: white;
+}
+
+.footer .links li {
+ color: #b3b3b3;
+ transition: 0.3s;
+}
+
+.footer .links li:hover {
+ color: white;
+ padding-left: 10px;
+}
+
+.footer .contact p {
+ color: #b3b3b3;
+}
+
+.footer .contact .social i {
+ background-color: #1e2d4e;
+ color: var(--green-color);
+ padding: 10px;
+ border-radius: 50%;
+ transition: 0.3s;
+}
+
+.footer .contact .social i:hover {
+ background-color: var(--green-color);
+ color: var(--dark-color);
+}
+/* End Footer */
